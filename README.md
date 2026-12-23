@@ -102,7 +102,7 @@ Test locally:
 
 ```bash
 curl http://localhost:3000/
-curl -u admin:replace-me-too http://localhost:3000/secret
+curl -u admin:password http://localhost:3000/secret
 ```
 
 ---
