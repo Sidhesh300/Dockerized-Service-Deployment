@@ -3,6 +3,7 @@
 A minimal Node.js + Express service containerized with Docker and deployed to an Azure VM via GitHub Actions and GitHub Container Registry (GHCR). Every push to `main` builds a new image, pushes it to GHCR, and redeploys the container with secrets injected at runtime.
 
 
+
 **Sections:** [Tech Stack](#tech-stack) · [API](#api) · [Architecture](#architecture) · [Prerequisites](#prerequisites) · [Local Development](#local-development) · [Azure Setup](#azure-setup) · [CI/CD Pipeline](#cicd-pipeline) · [Verification](#verification) · [Security Notes](#security-notes) · [Troubleshooting](#troubleshooting) · [Cleanup](#cleanup)
 
 ---
