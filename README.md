@@ -73,9 +73,9 @@ flowchart LR
 Create a `.env` file in the project root (do not commit it):
 
 ```ini
-SECRET_MESSAGE=replace-me
+SECRET_MESSAGE=This is a secret message
 USERNAME=admin
-PASSWORD=replace-me-too
+PASSWORD=******
 ```
 
 ```bash
